@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bluestock Weekly Mutual Fund Performance Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6f9; color: #1a202c; margin: 0; padding: 24px; }
+    .card { max-width: 820px; margin: auto; background: #ffffff; border-radius: 8px; padding: 28px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .header { background: #0f2c59; color: #ffffff; padding: 18px 24px; border-radius: 6px; margin-bottom: 20px; }
+    .header h1 { margin: 0; font-size: 20px; }
+    .header p { margin: 4px 0 0; font-size: 13px; color: #cbd5e0; }
+    .kpi-row { display: flex; gap: 14px; margin-bottom: 20px; }
+    .kpi { flex: 1; background: #edf2f7; padding: 12px 14px; border-radius: 6px; border-left: 4px solid #2b6cb0; }
+    .kpi .val { font-size: 18px; font-weight: bold; color: #0f2c59; }
+    .kpi .lbl { font-size: 12px; color: #4a5568; }
+    h2 { font-size: 16px; color: #0f2c59; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; margin-top: 22px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    th { background: #0f2c59; color: #ffffff; text-align: left; padding: 8px; }
+    td { padding: 8px; border-bottom: 1px solid #e2e8f0; }
+    tr:nth-child(even) { background: #f8fafc; }
+    .footer { margin-top: 24px; font-size: 11px; color: #718096; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h1>BLUESTOCK FINTECH — Weekly Mutual Fund Performance Summary</h1>
+      <p>Generated on 31 Dec 2026, 04:32 PM | Automated Analytics Digest</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="val">Rs. 31,002 Cr</div><div class="lbl">Latest Monthly SIP (2025-12)</div></div>
+      <div class="kpi"><div class="val">9.35 Cr</div><div class="lbl">Active SIP Accounts</div></div>
+      <div class="kpi"><div class="val">31.50%</div><div class="lbl">Top Fund 3Y CAGR</div></div>
+      <div class="kpi"><div class="val">1.64</div><div class="lbl">Top Fund Sharpe Ratio</div></div>
+    </div>
+
+    <h2>Top 5 Ranked Funds (Composite Scorecard)</h2>
+    <table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rank</th>
+      <th>scheme_name</th>
+      <th>sub_category</th>
+      <th>cagr_3yr_pct</th>
+      <th>sharpe_ratio</th>
+      <th>alpha_pct</th>
+      <th>composite_score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Mirae Asset Large Cap Fund - Regular - Growth</td>
+      <td>Large Cap</td>
+      <td>31.50</td>
+      <td>1.637</td>
+      <td>26.98</td>
+      <td>84.75</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>HDFC Mid-Cap Opportunities Fund - Regular - Growth</td>
+      <td>Mid Cap</td>
+      <td>33.76</td>
+      <td>1.184</td>
+      <td>27.20</td>
+      <td>82.25</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>ICICI Pru Midcap Fund - Regular - Growth</td>
+      <td>Mid Cap</td>
+      <td>29.65</td>
+      <td>1.297</td>
+      <td>29.26</td>
+      <td>82.25</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Kotak Flexicap Fund - Regular - Growth</td>
+      <td>Flexi Cap</td>
+      <td>25.41</td>
+      <td>1.459</td>
+      <td>27.33</td>
+      <td>79.75</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Axis Midcap Fund - Regular - Growth</td>
+      <td>Mid Cap</td>
+      <td>36.24</td>
+      <td>1.062</td>
+      <td>26.08</td>
+      <td>77.00</td>
+    </tr>
+  </tbody>
+</table>
+
+    <h2>Tail Risk Watchlist (95% Daily VaR &amp; CVaR)</h2>
+    <table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>scheme_name</th>
+      <th>sub_category</th>
+      <th>daily_var_95_pct</th>
+      <th>daily_cvar_95_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SBI Small Cap Fund - Direct Plan - Growth</td>
+      <td>Small Cap</td>
+      <td>-2.686</td>
+      <td>-3.238</td>
+    </tr>
+    <tr>
+      <td>Axis Small Cap Fund - Regular - Growth</td>
+      <td>Small Cap</td>
+      <td>-2.619</td>
+      <td>-3.167</td>
+    </tr>
+    <tr>
+      <td>ABSL Small Cap Fund - Regular - Growth</td>
+      <td>Small Cap</td>
+      <td>-2.602</td>
+      <td>-3.246</td>
+    </tr>
+    <tr>
+      <td>Nippon India Small Cap Fund - Regular - Growth</td>
+      <td>Small Cap</td>
+      <td>-2.544</td>
+      <td>-3.230</td>
+    </tr>
+    <tr>
+      <td>SBI Small Cap Fund - Regular Plan - Growth</td>
+      <td>Small Cap</td>
+      <td>-2.451</td>
+      <td>-3.060</td>
+    </tr>
+  </tbody>
+</table>
+
+    <div class="footer">
+      Bluestock Fintech Mutual Fund Analytics Platform &bull; Educational &amp; Analytical Use Only
+    </div>
+  </div>
+</body>
+</html>
